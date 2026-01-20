@@ -1,0 +1,24 @@
+name = "feedback-dashboard"
+main = "src/index.js"
+compatibility_date = "2024-01-01"
+
+[env.production]
+name = "feedback-dashboard"
+
+# D1 Database binding
+[[d1_databases]]
+binding = "DB"
+database_name = "feedback-db"
+database_id = "58996299-9701-4601-8e92-30d5c292b08d" # Will be filled after database creation
+
+# Workers AI binding
+[ai]
+binding = "AI"
+
+# KV binding (optional, for caching)
+[[kv_namespaces]]
+binding = "CACHE"
+id = "6ca124e7775f489989b27e5104b3da3e"
+preview_id = "6e8d698985b5485b92b7be3d572d237a"
+
+# Workflows (configured via dashboard or API)
